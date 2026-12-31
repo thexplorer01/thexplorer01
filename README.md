@@ -1,52 +1,27 @@
-<h2 align="left">Hi 👋! I'm Chinmay Raut, a Student Developer (AIDS Enthusiast) from Mumbai.</h2>
+# Chinmay Raut
 
-###
+**Final-year B.Tech student · Computer Science & Engineering (Data Science)**  
+St. John College of Engineering and Management, Palghar · Class of 2027
 
-<p>I’m passionate about learning new technologies, building cool projects, and sharing knowledge with the developer community. 🚀 I believe in continuous learning and exploring new ideas. Let’s connect and create something amazing together!</p>
+I like working on questions I can check against the data. If someone takes a day off, which shifts lose coverage? If I filter a housing dataset to one neighbourhood, how many listings are left behind the median?
 
-<p>⚡ Fun fact: I love exploring tech and I'm always up for a challenge!</p>
+I'm looking for internships and entry-level roles in data analysis and Python or SQL development. I'm working towards data engineering.
 
-###
+[Portfolio](https://thexplorer01.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/chinmay-raut-7720242b1) · [All repositories](https://github.com/thexplorer01?tab=repositories)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thexplorer01&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="Chinmay's GitHub stats"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=thexplorer01&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="Chinmay's languages graph"  />
-</div>
+## Projects to explore
 
-###
+| Project | What to try | Tools |
+| --- | --- | --- |
+| [Smart roster planner](https://github.com/thexplorer01/smart-roster-management-system) | Generate the December sample, mark someone unavailable and inspect the coverage gaps before finalizing. | Python, SQLite, Streamlit |
+| [Mumbai housing explorer](https://github.com/thexplorer01/mumbai-real-estate) | Compare localities on a map and export filtered rows. The 1,500 listings are synthetic, so the exercise is about exploring the data. | pandas, Plotly, scikit-learn |
+| [Stock trend notebook](https://github.com/thexplorer01/Stock-Market-Trend-Analysis) | Compare daily returns for four companies and examine how a next-day regression is tested in time order. | Jupyter, yfinance, Matplotlib |
 
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+## A closer look at the code
 
-###
+- [Scheduler tests](https://github.com/thexplorer01/smart-roster-management-system/blob/main/tests/test_scheduler.py) cover cases like counting the same employee twice and moving a coverage gap from one team to another.
+- [Housing data generator](https://github.com/thexplorer01/mumbai-real-estate/blob/main/generate_data.py) shows where the examples come from. Reading it helps explain why a model can score well on generated records.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="C# logo"  />
-</div>
+## What I'm learning
 
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/chinmay-raut-7720242b1" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn logo"  />
-  </a>
-</div>
-
-###
-
-<br clear="both">
-
-###
-
-
+I'm focusing on SQL joins, window functions and ways to validate data before it reaches a dashboard. My next goal is to turn a notebook analysis into a repeatable Python pipeline with checks for missing and duplicate rows.
