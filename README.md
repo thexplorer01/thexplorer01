@@ -3,8 +3,8 @@
 I’m in my final year of **B.Tech in Computer Science & Engineering (Data Science)** at St. John College of Engineering and Management, Palghar. I’m looking for internships and entry-level work in **data analysis, Python and SQL**.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thexplorer01&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="Chinmay's GitHub stats"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=thexplorer01&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="Chinmay's languages graph"  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thexplorer01&theme=dracula" height="150" alt="Chinmay's GitHub stats"  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thexplorer01&theme=dracula" height="150" alt="Chinmay's languages graph"  />
 </div>
 
 <img align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
