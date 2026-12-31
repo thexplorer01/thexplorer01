@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="230" viewBox="0 0 1080 230" role="img" aria-labelledby="title">
+<title id="title">नमस्कार, I'm Chinmay Raut. From questions to data to code.</title>
+<rect width="1080" height="230" rx="22" fill="#102337"/>
+<g font-family="Verdana, sans-serif">
+<text x="50" y="56" font-size="23" fill="#68e1cc">नमस्कार  /  HELLO</text>
+<text x="46" y="129" font-size="64" font-weight="bold" fill="#fcf6e7">Chinmay Raut</text>
+<text x="50" y="183" font-size="23" fill="#c3d4e3">Computer Science · Data Science · 2027</text>
+<g fill="none" stroke-width="9">
+<path d="M605 0V49Q605 75 631 75H805Q833 75 833 103V230" stroke="#ffb460"/>
+<path d="M550 230V181Q550 150 581 150H914Q942 150 942 122V0" stroke="#68e1cc"/>
+</g>
+<g fill="#fcf6e7" stroke="#102337" stroke-width="5"><circle cx="685" cy="75" r="12"/><circle cx="833" cy="150" r="15"/><circle cx="942" cy="51" r="12"/></g>
+<g fill="#fcf6e7" font-size="21"><text x="650" y="44">Questions</text><text x="756" y="188">Data</text><text x="969" y="59">Code</text></g>
+</g></svg>
